@@ -1,0 +1,31 @@
+# Lecture notes (not to be pushed)
+ts-vs-js.html
+TypeScript-Lecture.html
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Compiled TypeScript output (hello-world)
+hello-world/*.js
+hello-world/*.js.map
+hello-world/*.d.ts
+hello-world/*.d.ts.map
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
