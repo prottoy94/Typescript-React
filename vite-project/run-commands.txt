@@ -1,0 +1,20 @@
+How to start the local server (Vite + React)
+
+1. Open a terminal and go to the project folder:
+   cd d:\Typescript_React\vite-project
+
+2. Install dependencies (only needed the first time, or after package.json changes):
+   npm install
+
+3. Start the development server:
+   npm run dev
+
+4. Open the URL Vite prints in your browser (usually):
+   http://localhost:5173
+
+5. Stop the server:
+   Press Ctrl+C in the terminal
+
+Other useful commands:
+   npm run build     - create a production build in dist/
+   npm run preview   - serve the production build locally
