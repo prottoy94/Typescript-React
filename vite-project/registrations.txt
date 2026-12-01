@@ -1,0 +1,9 @@
+---- Registration (01/12/2026, 10:38:30 am) ----
+Name: Pro
+Email: prot@gmail.com
+Age: 14
+Phone: 01718660001
+Gender: Male
+Country: Bangladesh
+Agreed to terms: Yes
+

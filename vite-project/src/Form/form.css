@@ -1,0 +1,110 @@
+.registration-form {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: min(460px, calc(100% - 2rem));
+  margin: 2rem auto;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  color: #172554;
+  background: #fff;
+  border: 1px solid #dbeafe;
+  border-radius: 1rem;
+  box-shadow: 0 1.25rem 3rem rgb(30 64 175 / 12%);
+  font-family: system-ui, sans-serif;
+}
+
+.registration-form h2 {
+  margin: 0 0 0.25rem;
+  color: #1e3a8a;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.registration-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.registration-form input:not([type='radio']):not([type='checkbox']),
+.registration-form select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.8rem;
+  color: #172554;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.55rem;
+  font: inherit;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgb(37 99 235 / 18%);
+}
+
+.registration-form .radio-group {
+  display: grid;
+  gap: 0.6rem;
+  color: #172554;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.registration-form .radio-group label,
+.registration-form .checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 400;
+}
+
+.registration-form input[type='radio'],
+.registration-form input[type='checkbox'] {
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+  border: 0;
+  accent-color: #2563eb;
+}
+
+.registration-form .error {
+  margin: -0.65rem 0 0;
+  color: #b91c1c;
+  font-size: 0.85rem;
+}
+
+.registration-form .button {
+  min-height: 2.9rem;
+  margin-top: 0.25rem;
+  background: #2563eb;
+  border-radius: 0.6rem;
+  font: inherit;
+  font-weight: 700;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.registration-form .button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.registration-form .button:focus-visible {
+  outline: 3px solid rgb(37 99 235 / 35%);
+  outline-offset: 3px;
+}
+
+.registration-form .form-message {
+  margin: 0;
+  padding: 0.75rem;
+  color: #166534;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 0.55rem;
+  text-align: center;
+}

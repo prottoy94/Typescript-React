@@ -8,9 +8,13 @@ import UserGreeting from './UserGreeting.tsx'
 import List from './List.tsx'
 import ProfilePicture from './ProfilePic.tsx'
 import MyComponent from './MyComponent.tsx'
+import MyComponent2 from './MyComponent2.tsx'
+import Counter from './Counter.tsx'
+import FormApp from './Form/App.tsx'
 
 
 function App() {
+  const isRegistrationPage = window.location.pathname === '/register'
 
   const fruits = [{id: 1, name: "apple", calories: 95},
                     {id: 2, name: "orange", calories: 45},
@@ -27,20 +31,30 @@ function App() {
   return (
     <>
       <Header title="My website" links={['Home', 'About', 'Contact', 'Blog']} />
-     
-      <main>
-        <Food />
-        <Card />
-        <Button />
-        <Student name="Spongebob" age={30} isStudent={true} />
-        <Student name="Patrick" age={42} isStudent={false} />
-        <UserGreeting isLoggedIn={true} username="Alice" />
-        <List items={fruits} category="Fruits"/>
-        <List items={vegetables} category="Vegetables"/>
-        <ProfilePicture />
-        <MyComponent />
-        {/* Start building your page here */}
-      </main>
+
+      {isRegistrationPage ? (
+        <main>
+          <p><a href="/">Back to home</a></p>
+          <FormApp />
+        </main>
+      ) : (
+        <main>
+          <p><a href="/register">Open the registration form</a></p>
+          <Food />
+          <Card />
+          <Button />
+          <Student name="Spongebob" age={30} isStudent={true} />
+          <Student name="Patrick" age={42} isStudent={false} />
+          <UserGreeting isLoggedIn={true} username="Alice" />
+          <List items={fruits} category="Fruits"/>
+          <List items={vegetables} category="Vegetables"/>
+          <ProfilePicture />
+          <MyComponent />
+          <MyComponent2 />
+          <Counter />
+          {/* Start building your page here */}
+        </main>
+      )}
 
       <Footer text="© 2026 My website" links={['Privacy', 'Terms']} />
     </>

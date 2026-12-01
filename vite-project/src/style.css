@@ -52,3 +52,45 @@ body {
 .student p {
   margin: 6px 0;
 }
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 350px;
+  margin: 10px;
+  padding: 20px;
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.registration-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.registration-form input,
+.registration-form select {
+  padding: 6px;
+  border: 1px solid hsl(0, 0%, 70%);
+  border-radius: 5px;
+}
+
+.registration-form .radio-group label,
+.registration-form .checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.registration-form .error {
+  color: hsl(0, 70%, 45%);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.registration-form .form-message {
+  color: hsl(140, 60%, 30%);
+}
